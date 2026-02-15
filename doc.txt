@@ -1,0 +1,5 @@
+
+
+robomimic v0.5.0
+robosuite == 1.5.1
+python dataset_states_to_obs.py --done_mode 2 --dataset /root/robomimic/datasets/lift/ph/demo_v15.hdf5 --output_name image.hdf5 --camera_names agentview robot0_eye_in_hand --camera_height 84 --camera_width 84
